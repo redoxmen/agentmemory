@@ -97,7 +97,8 @@ Release assets:
 |---|---|
 | `AgentMemory-Setup.exe` | Windows 10/11 x64 installer, per-user, no admin rights |
 | `SHA256SUMS.txt` | SHA-256 checksum for the installer |
-| `AgentMemory-1.0.0-notes.md` | Release notes |
+
+The release page contains the full release notes.
 
 1. Download `AgentMemory-Setup.exe`.
 2. Check the SHA-256 value against `SHA256SUMS.txt`:
