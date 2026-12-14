@@ -1,0 +1,8 @@
+{
+  "name": "@agentmemory/core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": { "@agentmemory/shared": "1.0.0", "@agentmemory/database": "1.0.0" }
+}

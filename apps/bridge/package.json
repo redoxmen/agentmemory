@@ -1,0 +1,12 @@
+{
+  "name": "@agentmemory/bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@agentmemory/credentials": "1.0.0",
+    "@agentmemory/shared": "1.0.0",
+    "@modelcontextprotocol/client": "2.5.0",
+    "@modelcontextprotocol/server": "2.5.0"
+  }
+}

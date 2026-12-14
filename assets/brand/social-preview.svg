@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="AgentMemory social preview">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9afff"/><stop offset="1" stop-color="#6d76e8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#8f97ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8f97ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1b1e26" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="#0a0b0d"/>
+  <rect width="1280" height="640" fill="url(#grid)" opacity="0.6"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="638.5" fill="none" stroke="#22252d" stroke-width="1.5"/>
+  <g transform="translate(88,96)">
+    <rect width="76" height="76" rx="17" fill="#16181f" stroke="#2a2e38" stroke-width="2"/>
+    <g fill="url(#accent)">
+      <rect x="19" y="21" width="24" height="6" rx="3"/>
+      <rect x="19" y="35" width="38" height="6" rx="3" opacity=".78"/>
+      <rect x="19" y="49" width="17" height="6" rx="3" opacity=".56"/>
+    </g>
+    <circle cx="54" cy="52" r="5" fill="none" stroke="url(#accent)" stroke-width="2.6"/>
+  </g>
+  <text x="184" y="146" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#e8e9ec" letter-spacing="-0.8">AgentMemory</text>
+  <text x="88" y="284" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f4f5f8" letter-spacing="-1.8">One memory. Every agent.</text>
+  <text x="88" y="346" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#8f97ff" letter-spacing="-1.8">Never lose context.</text>
+  <text x="88" y="406" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#a4a9b3">Local-first persistent memory for AI coding agents. Shared over MCP.</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#a4a9b3">
+    <rect x="88" y="454" width="132" height="36" rx="7" fill="#111216" stroke="#262a32"/>
+    <text x="112" y="478">Local MCP</text>
+    <rect x="236" y="454" width="112" height="36" rx="7" fill="#111216" stroke="#262a32"/>
+    <text x="260" y="478">SQLite</text>
+    <rect x="364" y="454" width="98" height="36" rx="7" fill="#111216" stroke="#262a32"/>
+    <text x="388" y="478">FTS5</text>
+    <rect x="478" y="454" width="142" height="36" rx="7" fill="#111216" stroke="#262a32"/>
+    <text x="502" y="478">sqlite-vec</text>
+  </g>
+  <g transform="translate(920,150)" stroke="#2a2e38" fill="none">
+    <rect x="0" y="0" width="272" height="336" rx="14" fill="#0d0e11"/>
+    <rect x="0" y="0" width="272" height="44" rx="14" fill="#111216" stroke="none"/>
+    <circle cx="24" cy="22" r="4" fill="#ef767a" stroke="none"/>
+    <circle cx="40" cy="22" r="4" fill="#e8b45c" stroke="none"/>
+    <circle cx="56" cy="22" r="4" fill="#58d68d" stroke="none"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#a4a9b3" stroke="none">
+      <text x="20" y="84">projects</text>
+      <text x="20" y="120">memories</text>
+      <text x="20" y="156">checkpoints</text>
+      <text x="20" y="192">handovers</text>
+      <text x="20" y="228">agents</text>
+    </g>
+    <g fill="#8f97ff" stroke="none">
+      <rect x="176" y="73" width="58" height="12" rx="6" opacity=".85"/>
+      <rect x="176" y="109" width="42" height="12" rx="6" opacity=".7"/>
+      <rect x="176" y="145" width="66" height="12" rx="6" opacity=".55"/>
+      <rect x="176" y="181" width="30" height="12" rx="6" opacity=".4"/>
+      <rect x="176" y="217" width="50" height="12" rx="6" opacity=".85"/>
+    </g>
+    <rect x="20" y="262" width="232" height="1" fill="#1f222a" stroke="none"/>
+    <circle cx="32" cy="296" r="4" fill="#58d68d" stroke="none"/>
+    <text x="46" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#a4a9b3" stroke="none">Backend healthy</text>
+  </g>
+</svg>

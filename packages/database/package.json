@@ -1,0 +1,8 @@
+{
+  "name": "@agentmemory/database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": { "@agentmemory/shared": "1.0.0", "better-sqlite3": "13.2.0", "sqlite-vec": "0.1.9" }
+}

@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "es2023", "module": "esnext", "moduleResolution": "bundler",
+    "strict": true, "noUncheckedIndexedAccess": true, "noEmit": true,
+    "skipLibCheck": true, "types": ["node"], "esModuleInterop": true
+  },
+  "include": ["packages/*/src", "apps/*/src", "tests"],
+  "exclude": ["apps/dashboard", "node_modules"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@agentmemory/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": { "@agentmemory/credentials": "1.0.0", "@agentmemory/shared": "1.0.0", "@agentmemory/database": "1.0.0", "@agentmemory/core": "1.0.0", "@agentmemory/embeddings": "1.0.0", "@agentmemory/mcp": "1.0.0", "fastify": "5.12.8" }
+}

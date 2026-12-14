@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+apps/dashboard/dist/
+apps/dashboard/src-tauri/target/
+apps/dashboard/src-tauri/gen/
+
+# Local data and secrets
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+.env.*
+admin-token
+runtime.json
+credentials/
+backups/
+*.pre-restore-*.db
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+dist/test-install/
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Agent tooling
+.freebuff/

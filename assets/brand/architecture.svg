@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" role="img" aria-label="AgentMemory architecture: MCP clients connect through the STDIO bridge or local MCP endpoint to the backend, which stores data in SQLite.">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5c6270"/>
+    </marker>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9afff"/><stop offset="1" stop-color="#6d76e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="900" fill="#0a0b0d"/>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="750" y="58" text-anchor="middle" font-size="30" font-weight="700" fill="#e8e9ec">AgentMemory architecture (local-first)</text>
+    <text x="750" y="88" text-anchor="middle" font-size="16" fill="#8b919c">All servers bind to 127.0.0.1. No cloud service is required.</text>
+
+    <g>
+      <rect x="70" y="140" width="330" height="200" rx="14" fill="#0d0e11" stroke="#24272e"/>
+      <text x="96" y="176" font-size="16" font-weight="600" fill="#e8e9ec">MCP clients</text>
+      <g font-size="14" fill="#a4a9b3">
+        <rect x="96" y="196" width="278" height="32" rx="7" fill="#111216" stroke="#1f222a"/><text x="112" y="217">Claude Desktop</text>
+        <rect x="96" y="236" width="278" height="32" rx="7" fill="#111216" stroke="#1f222a"/><text x="112" y="257">Claude Code</text>
+        <rect x="96" y="276" width="278" height="32" rx="7" fill="#111216" stroke="#1f222a"/><text x="112" y="297">OpenCode / other MCP clients</text>
+      </g>
+    </g>
+
+    <g>
+      <rect x="560" y="140" width="330" height="200" rx="14" fill="#0d0e11" stroke="#24272e"/>
+      <text x="586" y="176" font-size="16" font-weight="600" fill="#e8e9ec">Connection layer</text>
+      <g font-size="14" fill="#a4a9b3">
+        <rect x="586" y="196" width="278" height="40" rx="7" fill="#14161c" stroke="#2a2e38"/><text x="602" y="221">STDIO bridge (Node)</text>
+        <rect x="586" y="246" width="278" height="40" rx="7" fill="#14161c" stroke="#2a2e38"/><text x="602" y="271">Local MCP endpoint /mcp</text>
+      </g>
+      <text x="586" y="312" font-size="12" fill="#747a86">Agent token · per-project permission</text>
+    </g>
+
+    <g>
+      <rect x="1050" y="120" width="380" height="500" rx="14" fill="#0d0e11" stroke="#24272e"/>
+      <text x="1076" y="156" font-size="16" font-weight="600" fill="#e8e9ec">Local backend (one per user)</text>
+      <g font-size="13" fill="#a4a9b3">
+        <rect x="1076" y="176" width="328" height="64" rx="8" fill="#111216" stroke="#1f222a"/>
+        <text x="1092" y="202" font-size="14" fill="#e8e9ec">Admin API :4765</text>
+        <text x="1092" y="224">Projects, memories, tasks, decisions</text>
+
+        <rect x="1076" y="256" width="328" height="64" rx="8" fill="#111216" stroke="#1f222a"/>
+        <text x="1092" y="282" font-size="14" fill="#e8e9ec">MCP server :4766</text>
+        <text x="1092" y="304">20 tools · resources · prompts</text>
+
+        <rect x="1076" y="336" width="328" height="64" rx="8" fill="#111216" stroke="#1f222a"/>
+        <text x="1092" y="362" font-size="14" fill="#e8e9ec">Search</text>
+        <text x="1092" y="384">FTS5 keywords + sqlite-vec vectors</text>
+
+        <rect x="1076" y="416" width="328" height="64" rx="8" fill="#111216" stroke="#1f222a"/>
+        <text x="1092" y="442" font-size="14" fill="#e8e9ec">Embedding worker</text>
+        <text x="1092" y="464">Optional Ollama · falls back to keyword</text>
+
+        <rect x="1076" y="496" width="328" height="92" rx="8" fill="#101318" stroke="#2f3440"/>
+        <text x="1092" y="522" font-size="14" fill="#e8e9ec">SQLite database (WAL)</text>
+        <text x="1092" y="544">projects · memories · tasks · decisions</text>
+        <text x="1092" y="564">checkpoints · handovers · agents · activity</text>
+      </g>
+    </g>
+
+    <g>
+      <rect x="70" y="420" width="510" height="200" rx="14" fill="#0d0e11" stroke="#24272e"/>
+      <text x="96" y="456" font-size="16" font-weight="600" fill="#e8e9ec">Desktop dashboard (Tauri 2)</text>
+      <text x="96" y="484" font-size="14" fill="#a4a9b3">React 19 interface over the admin API.</text>
+      <text x="96" y="508" font-size="14" fill="#a4a9b3">The admin token stays in the Rust shell.</text>
+      <text x="96" y="532" font-size="14" fill="#a4a9b3">No HTML injection. Strict content policy.</text>
+      <rect x="96" y="560" width="200" height="30" rx="6" fill="#14161c" stroke="#2a2e38"/>
+      <text x="112" y="580" font-size="12" fill="#a4a9b3">13 pages, dark theme</text>
+    </g>
+
+    <g>
+      <rect x="70" y="670" width="1360" height="150" rx="14" fill="#0d0e11" stroke="#3a2f2f" stroke-dasharray="6 5"/>
+      <text x="96" y="706" font-size="16" font-weight="600" fill="#e8b45c">Remote MCP gateway — not implemented in this release</text>
+      <text x="96" y="736" font-size="14" fill="#a4a9b3">There is no remote transport, gateway, connector or hosted relay in the code.</text>
+      <text x="96" y="760" font-size="14" fill="#a4a9b3">Remote agents cannot reach a local database. The desktop PC must be online for local clients.</text>
+      <text x="96" y="790" font-size="13" fill="#747a86">Planned direction: a separate gateway with its own authentication. It is not part of v1.0.0.</text>
+    </g>
+
+    <g stroke="#5c6270" stroke-width="1.6" fill="none">
+      <path d="M400 240 H560" marker-end="url(#arrow)"/>
+      <path d="M890 240 H1050" marker-end="url(#arrow)"/>
+      <path d="M400 520 H560" marker-end="url(#arrow)"/>
+      <path d="M890 520 H1050" marker-end="url(#arrow)"/>
+    </g>
+    <text x="700" y="228" text-anchor="middle" font-size="12" fill="#747a86">JSON-RPC over stdio / HTTP</text>
+    <text x="700" y="508" text-anchor="middle" font-size="12" fill="#747a86">admin token (/api/v1 only)</text>
+  </g>
+</svg>
