@@ -16,7 +16,7 @@ apps/dashboard/src-tauri/gen/
 .env.*
 admin-token
 runtime.json
-credentials/
+/credentials/
 backups/
 *.pre-restore-*.db
 
